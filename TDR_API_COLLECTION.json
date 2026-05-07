@@ -1,0 +1,103 @@
+{
+  "name": "TDR API",
+  "version": "1",
+  "items": [
+    {
+      "type": "http",
+      "name": "REGISTER",
+      "request": {
+        "url": "http://localhost:3000/auth/register",
+        "method": "POST",
+        "headers": [
+          { "name": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "json",
+          "json": "{ \"email\": \"test@test.com\", \"password\": \"123456\" }"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "LOGIN",
+      "request": {
+        "url": "http://localhost:3000/auth/login",
+        "method": "POST",
+        "headers": [
+          { "name": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "json",
+          "json": "{ \"email\": \"test@test.com\", \"password\": \"123456\" }"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "USERS",
+      "request": {
+        "url": "http://localhost:3000/users",
+        "method": "GET"
+      }
+    },
+    {
+      "type": "http",
+      "name": "GET MATCHES",
+      "request": {
+        "url": "http://localhost:3000/matches",
+        "method": "GET"
+      }
+    },
+    {
+      "type": "http",
+      "name": "GET MATCH BY ID",
+      "request": {
+        "url": "http://localhost:3000/matches/1",
+        "method": "GET"
+      }
+    },
+    {
+      "type": "http",
+      "name": "GET TEAMS",
+      "request": {
+        "url": "http://localhost:3000/teams",
+        "method": "GET"
+      }
+    },
+    {
+      "type": "http",
+      "name": "GET ROUNDS",
+      "request": {
+        "url": "http://localhost:3000/rounds",
+        "method": "GET"
+      }
+    },
+    {
+      "type": "http",
+      "name": "GET BETS",
+      "request": {
+        "url": "http://localhost:3000/bets",
+        "method": "GET",
+        "headers": [
+          { "name": "Authorization", "value": "Bearer {{token}}" }
+        ]
+      }
+    },
+    {
+      "type": "http",
+      "name": "CREATE BET",
+      "request": {
+        "url": "http://localhost:3000/bets",
+        "method": "POST",
+        "headers": [
+          { "name": "Content-Type", "value": "application/json" },
+          { "name": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "json",
+          "json": "{ \"userId\": 1, \"matchId\": 1, \"amount\": 50, \"prediction\": \"HOME_WIN\" }"
+        }
+      }
+    }
+  ]
+}

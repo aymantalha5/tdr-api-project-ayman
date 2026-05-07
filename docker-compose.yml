@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15
+    container_name: trd_db
+    restart: always
+    environment:
+      POSTGRES_USER: trd
+      POSTGRES_PASSWORD: trd
+      POSTGRES_DB: trd_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
