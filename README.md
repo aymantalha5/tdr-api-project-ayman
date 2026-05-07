@@ -1,15 +1,22 @@
-# projet-pw
+# TDR API Project
 
-To install dependencies:
+Backend betting API built with:
+- Bun
+- Hono
+- TypeORM
+- PostgreSQL
+- JWT Authentication
+
+## Features
+- Authentication
+- Users
+- Matches
+- Bets
+- Teams
+- Rounds
+
+## Run
 
 ```bash
 bun install
-```
-
-To run:
-
-```bash
-bun run 
-```
-
-This project was created using `bun init` in bun v1.3.4. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+bun run src/server.ts
